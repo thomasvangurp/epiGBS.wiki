@@ -4,7 +4,7 @@ Parameters sample:
 --r1_in
 /path/to/fastq_files/R1.fq.gz
 --r2_in
-/path/to/fastq_files//Vladimir_superpool_2.fq.gz
+/path/to/fastq_files/R2.fq.gz
 --mode
 pe
 -b
